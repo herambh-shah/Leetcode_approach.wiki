@@ -7,3 +7,8 @@
 Use stack to find the maximum rectangle area in row i | Time - O(n*m)
 Maximum rectangle area - find smallest number in left and right| can be optimized using stack
 
+# Sentence Screen Fitting 
+1. Loop over rows
+2. while (Check len+sentence[i] < cols) | update ans if end of array reached
+3. ALso use dp to store if any rows already start with a particular Index i.e dp[starting] = {number of sentences crossed, next index};
+
